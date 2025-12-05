@@ -1,4 +1,4 @@
 console.log("Hola Mundo desde Node.js");
 
-const nombre = "Juan";
+const nombre = "Edgar";
 console.log("Mi nombre es " + nombre);
